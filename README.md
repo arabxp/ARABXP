@@ -1,6 +1,19 @@
-## Snake (the game itself)
+# مؤسسة حسام للمقاولات
 
-Snake is a game in which a snake needs to explore an environment and catch the fruit without hitting any obstacle or itself. Every time the snake catches a fruit, its size increases.
+مؤسسة حسام للمقاولات مؤسسة وطنية متخصصة في تنفيذ أعمال المقاولات العامة
+والتشطيبات والصيانة، نعمل وفق أعلى معايير الجودة والالتزام.
 
-- [Coding "Snake" in 4 min 30 sec](https://www.youtube.com/watch?v=xGmXxpIj6vs)
-- [Mastering the Module Pattern](https://toddmotto.com/mastering-the-module-pattern/) (not really about Snake itself, but a pattern I tried to follow on the project)
+## خدماتنا
+- مقاولات عامة
+- تشطيبات داخلية وخارجية
+- أعمال كهرباء
+- أعمال سباكة
+- صيانة وترميم
+
+## موقع المؤسسة
+🌐 https://arabxp.github.io/ARABXP/
+
+## تواصل
+📞 0566179752
+
+© 2026 مؤسسة حسام للمقاولات

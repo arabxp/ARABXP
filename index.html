@@ -2,46 +2,79 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>مؤسسة حسام للمقاولات</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header class="hero">
+<header class="header">
   <h1>مؤسسة حسام للمقاولات</h1>
-  <p>نبني بثقة • ننجز باحتراف</p>
-  <a href="#projects" class="btn">مشاريعنا</a>
+  <p>خبرة منذ عام 1444/07/23 هـ</p>
 </header>
 
 <section class="about">
   <h2>من نحن</h2>
   <p>
-    مؤسسة متخصصة في أعمال المقاولات العامة، نلتزم بالجودة،
-    والدقة في التنفيذ، وتسليم المشاريع في الوقت المحدد.
+    مؤسسة متخصصة في أعمال المقاولات العامة، تنفيذ الفلل السكنية،
+    العمائر، المباني التجارية، والمشاريع الإنشائية بجودة عالية.
   </p>
 </section>
 
-<section id="projects" class="projects">
-  <h2>المشاريع</h2>
+<section class="projects">
+  <h2>بعض أعمالنا</h2>
 
-  <div class="projects-grid">
-    <div class="project-card">
-      <h3>مشروع سكني</h3>
+  <div class="grid">
+    <div class="card">
+      <img src="images/husam-1.jpg">
+      <h3>فيلا سكنية – ولي العهد</h3>
     </div>
-    <div class="project-card">
-      <h3>مشروع تجاري</h3>
+
+    <div class="card">
+      <img src="images/husam-2.jpg">
+      <h3>فيلا أبو مشعل العوالي</h3>
     </div>
-    <div class="project-card">
-      <h3>أعمال ترميم</h3>
+
+    <div class="card">
+      <img src="images/husam-3.jpg">
+      <h3>عمارة سكنية – الأعمار القديمة</h3>
+    </div>
+
+    <div class="card">
+      <img src="images/husam-4.jpg">
+      <h3>فلل دوبلكس – ولي العهد</h3>
+    </div>
+
+    <div class="card">
+      <img src="images/husam-5.jpg">
+      <h3>مشروع مستودعات</h3>
+    </div>
+
+    <div class="card">
+      <img src="images/husam-6.jpg">
+      <h3>مبنى تجاري</h3>
     </div>
   </div>
 </section>
 
-<footer>
+<section class="documents">
+  <h2>المستندات الرسمية</h2>
+
+  <div class="docs">
+    <img src="images/cr-thumb.jpg" onclick="openImage(this.src)">
+    <img src="images/bank-thumb.jpg" onclick="openImage(this.src)">
+    <img src="images/vat-thumb.jpg" onclick="openImage(this.src)">
+  </div>
+</section>
+
+<footer class="footer">
   <p>📞 0566179752</p>
-  <p>© جميع الحقوق محفوظة</p>
+  <p>© مؤسسة حسام للمقاولات</p>
 </footer>
 
+<a class="whatsapp" href="https://wa.me/966566179752" target="_blank">💬</a>
+
+<script src="script.js"></script>
 </body>
 </html>
